@@ -1,6 +1,3 @@
-Notes on Design Decisions
-=========================
-
 *I made some notes while developing the game. They were initially in their own file, but I thought I'd put them here just to share.
 **They contain spoilers.***
 
