@@ -1,5 +1,3 @@
-Introduction
-============
 Cheese Quest is a text-based adventure game, or more commonly referred to as interactive fiction, inspired by many of the games published by Infocom in the 1980s.
 While it works and has most of its critical bugs taken care of, this game is a clear example of what **not to do** when developing a game or any program for that manner.
 
