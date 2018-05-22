@@ -1,6 +1,3 @@
-Development History
--------------------
-
 Cheese Quest started development in 2016 while I was in my 3rd year majoring Geophysics at the University of Calgary.
 I had no prior programming knowledge or experience, and was taking an introduction to computer science course for non-computer science majors (CPSC 217) as required for my degree.
 
